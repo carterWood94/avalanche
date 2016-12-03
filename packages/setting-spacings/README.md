@@ -15,7 +15,7 @@ This package requires that [node-sass](https://github.com/sass/node-sass) (or on
 // Import the main file.
 @import '~@avalanche/setting-spacings';
 
-// Import just the setting file.
+// Import just the settings file.
 @import '~@avalanche/setting-spacings/scss/settings';
 ```
 
